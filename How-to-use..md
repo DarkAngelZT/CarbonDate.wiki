@@ -11,9 +11,8 @@
 Options | Function  
 ----------------------|----------------------  
 -a                    |     Loading all modules (default)  
--m [module names]     |     Specify mode, only load given module  
--e [module names] | Exclusive mode, load all modules except the given module  
-  
+-m [module names]     |     Specify mode, only load given modules  
+-e [module names] | Exclusive mode, load all modules except the given modules    
 -lm | List all the module available in the system  
 
 *System functions*  
