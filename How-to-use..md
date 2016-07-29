@@ -20,7 +20,7 @@ Options | Function
 Options | Function  
 ----------------------|----------------------  
 -v | Enable verbose output  
--t | Set time-out for services, avoid forever-waiting for a single service   
+-t \<Time in Seconds\> | Set time-out for services, avoid forever-waiting for a single service   
   
   
   
@@ -31,10 +31,10 @@ First you have to add -dev in the beginning of all options to turn on the develo
 Options | Functions
 ---|---
 -dev | turn on the develop mode
--am <file> | add module script (currently only support python script)
--rm <file> | remove module script (currently only support python script, with no sub folders)
--ak <keyname> <key> | add/update api key, system configuration, etc.
--rk <keyname> <key> | remove configuration key pair
+-am \<file\> | add module script (currently only support python script)
+-rm \<file\> | remove module script (currently only support python script, with no sub folders)
+-ak \<keyname\> \<key\> | add/update api key, system configuration, etc.
+-rk \<keyname\> \<key\> | remove configuration key pair
 -lk | list all the configuration key-value pair (**Environment value will overwrite certain value during runtime**)  
 
 *System configuration environment path*
