@@ -27,3 +27,22 @@ Options | Function
   
 **Developing mode**  
 ***********
+First you have to add -dev in the beginning of all options to turn on the development mode
+
+Options | Functions
+---|---
+-dev | turn on the develop mode
+-am <file> | add module script (currently only support python script)
+-rm <file> | remove module script (currently only support python script, with no sub folders)
+-ak <keyname> <key> | add/update api key, system configuration, etc.
+-rk <keyname> <key> | remove configuration key pair
+-lk | list all the configuration key-value pair (**Environment value will overwrite certain value during runtime**)  
+
+*System configuration environment path*
+
+Path | Value  
+---|---
+CD_Bitly_token | Your bitly access token
+CD_Bing_key | Your bing search API key  
+CD_Server_IP | IP of your carbon date tool host server
+CD_Server_port | Port of your carbon date tool host server
