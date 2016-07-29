@@ -1,3 +1,9 @@
+## Parsing pubdate from html pages
+There are a probably place for us to get the publish date of the page we are looking at. It is the pubdate property in the meta tag.  
+Details in this passage: [Blog about pubdate retreiving](http://blog.webhose.io/2015/12/13/articles-publication-date-extractor-an-overview/)
+
+***
+
 ## Look into Yahoo search api
 As we looking into yahoo search api, we can see on their documentation:
 ![example response from yahoo search]( https://raw.githubusercontent.com/DarkAngelZT/CarbonDate/master/doc/yahoo_doc.png )
