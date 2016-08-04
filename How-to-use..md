@@ -39,7 +39,7 @@ Options | Functions
 ---|---
 -lm | List all the module available in the system 
 -ak \<keyname\> \<key\> | add/update api key, system configuration, etc.
--rk \<keyname\> \<key\> | remove configuration key pair
+-rk \<keyname\> | remove configuration key pair
 -lk | list all the configuration key-value pair (**Environment value will overwrite certain value during runtime**)  
 
 *System configuration environment path*
