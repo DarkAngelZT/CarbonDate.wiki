@@ -2,28 +2,29 @@
 python server.py 
 ### How to add your module:
 
-Name your module main script as cdGet\<module name\>.py 
+1. Name your module main script as cdGet\<module name\>.py 
 
-And ensure the entry function is named get\<module name\>(url,outputArray, indexOfOutputArray,verbose=False)
+2. And ensure the entry function is named get\<module name\>(url,outputArray, indexOfOutputArray,verbose=False)
 
 for example your module name is Service,  
 then the script should be named cdGetService, and interface function should be named  
 `getService (url,outputArray, indexOfOutputArray,verbose=False)` 
 
-Copy your scripts and to folder ./modules, then the system will automaticaly detects and loads it.  
+3. Copy your scripts and to folder ./modules, then the system will automaticaly detects and loads it.  
 
-*You can also define your module display name by initializing the variable  
+**You can also define your module display name by initializing the variable**g  
 `moduleTag='module name'`  
 in the beginning of the script. This string will be displayed on the result.  
 
-### If your module have sub-module: 
+**Define your own interface**  
+If you want to define your own interface function name, simply initialize the variable in the beginning of the script:  
+`entry=‘Function name’`  
+
+###If your module have sub-module:
 
 *     If the sub-script is in a subfolder,bring folder with your script, carbon tool will ignore subfolders while loading 
 *     If the sub-script is not in a subfolder, after copying it to ./modules folder, add them into config file, under 'SystemUtility' field  
 
-### Define your own interface  
-If you want to define your own interface function name, simply initialize the variable in the beginning of the script:  
-`entry=‘Function name’`
 
 ##For Local version 
 
