@@ -1,9 +1,9 @@
-##For old version  
-`python local.py <your url>`
+## For Server version 
+python server.py 
 
-##For new version**  
---still in development--  
-local.py [-h] {search,dev}
+##For Local version 
+
+python local.py [-h] {search,dev}
 
 **Search mode** 
 ***
