@@ -6,11 +6,11 @@ python server.py
 
 2. And ensure the entry function is named get\<module name\>(url,outputArray, indexOfOutputArray,verbose=False)
 
-for example your module name is Service,  
-then the script should be named cdGetService, and interface function should be named  
-`getService (url,outputArray, indexOfOutputArray,verbose=False)` 
+ for example your module name is Service,  
+ then the script should be named cdGetService, and interface function should be named  
+ `getService (url,outputArray, indexOfOutputArray,verbose=False)` 
 
-3. Copy your scripts and to folder ./modules, then the system will automaticaly detects and loads it.  
+1. Copy your scripts and to folder ./modules, then the system will automaticaly detects and loads it.  
 
 **You can also define your module display name by initializing the variable**g  
 `moduleTag='module name'`  
