@@ -6,7 +6,7 @@ Details in this passage: [Blog about pubdate retreiving](http://blog.webhose.io/
 
 ## Look into Yahoo search api
 As we looking into yahoo search api, we can see on their documentation:
-![example response from yahoo search]( https://raw.githubusercontent.com/DarkAngelZT/CarbonDate/master/doc/yahoo_doc.png )
+![example response from yahoo search]( https://raw.githubusercontent.com/DarkAngelZT/CarbonDate/master/docs/yahoo_doc.png )
 Which shows potential use in our tool. 
 If this \<date\> tag indicates crawled date or discovered date of each link,  
 then it may be used as another service to look up in our carbon tool.
@@ -19,10 +19,10 @@ site claim that they can be next topsy.
 Unfortunately we cannot use them in our tool.  
 Below are 2 snapshot from two "topsy alternatives":  
 _keyhole.co_  
-![keyhole pic](https://raw.githubusercontent.com/DarkAngelZT/CarbonDate/master/doc/keyhole.png)
+![keyhole pic](https://raw.githubusercontent.com/DarkAngelZT/CarbonDate/master/docs/keyhole.png)
   
 _tweetbinder_
-![tweetbinder pic](https://raw.githubusercontent.com/DarkAngelZT/CarbonDate/master/doc/tweetbinder.png)
+![tweetbinder pic](https://raw.githubusercontent.com/DarkAngelZT/CarbonDate/master/docs/tweetbinder.png)
   
 We can see although these are very good statistic tools for analysing tweets,  
 we are looking for raw tweets, which allow us to retrieve post date of them.  
