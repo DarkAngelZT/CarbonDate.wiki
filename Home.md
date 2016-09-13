@@ -1,7 +1,7 @@
 Welcome to the CarbonDate wiki!
 ***
 
-![project icon](https://github.com/DarkAngelZT/CarbonDate/raw/master/doc/icon.jpg)  
+![project icon](https://github.com/DarkAngelZT/CarbonDate/raw/master/docs/icon.jpg)  
 Present by Old Dominion University Web Science Group  
 
 ***
