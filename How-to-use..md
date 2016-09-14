@@ -1,4 +1,4 @@
-## For Server version 
+## For Server running 
 `./main.py -s`  
 or  
 `python server.py `
@@ -29,10 +29,10 @@ If you want to define your own interface function name, simply initialize the va
 *     If the sub-script is not in a subfolder, after copying it to ./modules folder, add them into config file, under 'SystemUtility' field  
 
 
-##For Local version 
-./main.py -l  {search,dev} [options]
+##For Local execution 
+`./main.py -l  {search,dev} [options]`  
 or  
-python local.py [-h] {search,dev}
+`python local.py [-h] {search,dev}`
 
 **Search mode** 
 ***
