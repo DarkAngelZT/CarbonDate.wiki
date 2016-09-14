@@ -1,10 +1,13 @@
 ## For Server version 
-python server.py 
+`./main.py -s`  
+or  
+`python server.py `
 ### How to add your module:
 
 1. Name your module main script as cdGet\<module name\>.py 
 
-2. And ensure the entry function is named get\<module name\>(url,outputArray, indexOfOutputArray,verbose=False)
+2. And ensure the entry function is named  
+`get\<module name\>(url,outputArray, indexOfOutputArray,verbose=False)`
 
  for example your module name is Service,  
  then the script should be named cdGetService, and interface function should be named  
@@ -12,7 +15,7 @@ python server.py
 
 1. Copy your scripts and to folder ./modules, then the system will automaticaly detects and loads it.  
 
-**You can also define your module display name by initializing the variable**g  
+**You can also define your module display name by initializing the variable**  
 `moduleTag='module name'`  
 in the beginning of the script. This string will be displayed on the result.  
 
@@ -27,13 +30,16 @@ If you want to define your own interface function name, simply initialize the va
 
 
 ##For Local version 
-
+./main.py -l  {search,dev} [options]
+or  
 python local.py [-h] {search,dev}
 
 **Search mode** 
 ***
 format  
-local.py search [-h] [-a | -m MODULE [MODULE ...] | -e MODULE [MODULE ...]] [-t TIMEOUT] [-v] url
+`./main.py -l search [-a | -m MODULE [MODULE ...] | -e MODULE [MODULE ...]] [-t TIMEOUT] [-v] URL`  
+or  
+`local.py search [-h] [-a | -m MODULE [MODULE ...] | -e MODULE [MODULE ...]] [-t TIMEOUT] [-v] URL`
 
 *Module manipulating*
 
@@ -58,7 +64,9 @@ Options | Function
 **Developing mode**  
 ***********
 format  
-local.py dev [-h] [-lm] [-ak KEY VALUE] [-rk KEY] [-lk]
+`./main.py -l dev [-lm] [-ak KEY VALUE] [-rk KEY] [-lk]`
+or  
+`local.py dev [-h] [-lm] [-ak KEY VALUE] [-rk KEY] [-lk]`
 
 Options | Functions
 ---|---
